@@ -42,7 +42,8 @@ FileMaker Pro **26.0.3** (September 2026) lists two clipboard fixes in its relea
 |---|---|
 | **[Bug 2](#bug-2)** — Configure AI Account (212) | **Fixed in one direction.** A step copied in FileMaker 2025 now pastes into 26.0.3 with every field. A step copied in 2026 still pastes into 2025 blank: 2025 does not know the corrected tag. |
 | **[Bug 3](#bug-3)** — Configure Machine Learning Model (202) | <span style="color:#d1242f"><b>Still present</b></span>. Broken in both directions, 2025 into 26.0.3 and 26.0.3 into 2025, and fields are still dropped. ai2fm repairs the step for either target. |
-| **[Bug 5](#bug-5)**, **[Bug 7](#bug-7)** | Still fixed. |
+| **[Bug 5](#bug-5)** — Perform RAG Action (219) | <span style="color:#d1242f"><b>Partly fixed</b></span>. The Response Target returns, but a **calculated** repetition on it pastes back **empty**: `Response Target: myTable::myField[5+$other]` comes back as `myField[]`. Tested by ai2fm on 26.0.3, 2026-10-18; [details](#bug-5). |
+| **[Bug 7](#bug-7)** | Still fixed. |
 | **[Bug 1](#bug-1)**, **[Bug 4](#bug-4)**, **[Bug 6](#bug-6)**, **[Bug 8](#bug-8)** | <span style="color:#d1242f"><b>Still present</b></span>. |
 | **[Bug 16](#bug-16)** — Set Zoom Level (97), **[Bug 17](#bug-17)** — Re-Login (138) | <span style="color:#d1242f"><b>Still present</b></span>. A step copied in 26.0.3 still carries its 2026-only data into the FileMaker 2025 (22.0.7) clipboard. |
 
@@ -89,7 +90,7 @@ Each bug below has a stable anchor. Our FileMaker reproducer files link straight
 | 2 | Configure AI Account (212) | XML tag renamed — versions can't share a step | <span style="color:#d1242f"><b>Still present</b></span> | **Fixed 2025 → 2026**; 2026 → 2025 still blank | 00917117 | [#bug-2](#bug-2) |
 | 3 | Configure Machine Learning Model (202) | Structure changed — a bad paste becomes a different command | <span style="color:#d1242f"><b>Still present</b></span> | <span style="color:#d1242f"><b>Still present</b></span> in both directions | 00917153 | [#bug-3](#bug-3) |
 | 4 | Set Data File Position (195) | New position value dropped on copy in 2026 | <span style="color:#d1242f"><b>Still present</b></span> | <span style="color:#d1242f"><b>Still present</b></span> | 00921415 | [#bug-4](#bug-4) |
-| 5 | Perform RAG Action — Add Data (219) | Response Target dropped for (Async) sources | **Fixed** | **Fixed** | 00916818 | [#bug-5](#bug-5) |
+| 5 | Perform RAG Action — Add Data (219) | Response Target dropped for (Async) sources | **Fixed** | <span style="color:#d1242f"><b>Partly fixed</b></span>: a calculated repetition on the Response Target pastes back empty | 00916818 | [#bug-5](#bug-5) |
 | 6 | Read from Data File (193) | Amount dropped on copy; two scripts look identical in 2025 | <span style="color:#d1242f"><b>Still present</b></span> | <span style="color:#d1242f"><b>Still present</b></span> | 00921417 | [#bug-6](#bug-6) |
 | 7 | Configure Prompt Template (226) | A Google step pastes back as OpenAI | **Fixed** | **Fixed** | — | [#bug-7](#bug-7) |
 | 8 | Refresh Portal (180) | A phantom parameter that exists, displays, cannot be set | <span style="color:#d1242f"><b>Still present</b></span> | <span style="color:#d1242f"><b>Still present</b></span> | 00920831 | [#bug-8](#bug-8) |
@@ -560,6 +561,36 @@ Perform RAG Action [ RAG Account Name: "theAccount" ; Space ID: "theID" ; Action
 ### The point
 
 FileMaker 2026 keeps the Add-Data Response Target for the synchronous sources and silently drops it for the *(Async)* ones. ai2fm mirrors the truth exactly: it preserves the value where FileMaker preserves it, flags the precise steps where FileMaker lost it, and rebuilds it the moment you re-enter it. Nothing correct is thrown away, and nothing lost is left silent.
+
+### Update 2026-10-18 — FileMaker 26.0.3: partly fixed
+
+On FileMaker Pro 26.0.3, ai2fm tested an **Add Data** step (From Text) whose Response Target carries a **calculated repetition**, as a field and as a variable.
+
+**Copying works.** The clipboard holds the Response Target and its repetition, inside `<RAGSpace>`:
+
+```xml
+      <DataSource>FromText</DataSource>
+      <InputText>
+        <Calculation><![CDATA["the text"]]></Calculation>
+      </InputText>
+      <Field type="AddDataResponse" table="myTable" id="7" repetition="0" name="myField"/>
+      <Repetition>
+        <Calculation><![CDATA[5+$other]]></Calculation>
+      </Repetition>
+```
+
+**Pasting does not.** Paste that same XML, FileMaker's own, back into the Script Workspace, and the repetition comes back **empty**:
+
+```
+Perform RAG Action [RAG Account Name:"theAccount"; Space ID:"theID"; Action:Add Data; RAG Data:From Text; "the text"; Response Target:myTable::myField[]]
+Perform RAG Action [RAG Account Name:"theAccount"; Space ID:"theID"; Action:Add Data; RAG Data:From Text; "the text"; Response Target:$theVar[]]
+```
+
+FileMaker writes a format it then cannot read back. The fix of 26.0.2 restored the Response Target itself, but not a calculated repetition on it.
+
+**What ai2fm does.** ai2fm writes the Response Target and its repetition exactly as FileMaker's own copy does, and puts a warning above the step, naming the calculation to re-enter by hand in the Script Workspace.
+
+**Not yet tested by ai2fm on 26.0.3:** a literal repetition (`myField[2]`), and the (Async) sources.
 
 *Reported to Claris, case 00916818 — [Data loss bug: "Response Target" is removed when copying/pasting Perform RAG Action (Add Data) script steps in Script Workspace](https://community.claris.com/en/s/question/0D5Vy00002p5t84KAA/data-loss-bug-response-target-is-removed-when-copyingpasting-perform-rag-action-add-data-script-steps-in-script-workspace).*
 
