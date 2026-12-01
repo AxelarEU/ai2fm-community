@@ -8,6 +8,22 @@ Welcome to the official community and issue tracker for **ai2fm**!
 
 ---
 
+## 🛡️ FM Shield — security for self-managed FileMaker Servers
+
+**FM Shield by ai2fm** is FileMaker Server security assessment and monitoring, now on its own website: **[fmshield.tech](https://fmshield.tech/)**.
+
+If you manage a FileMaker Server yourself, or look after servers for your clients, a list of technical warnings is only the beginning. You need to know which findings matter in your FileMaker environment, how to address them, and how to check the result. FM Shield gives you FileMaker-specific assessment, practical guidance and ongoing monitoring, with readable findings and the evidence behind them.
+
+* **See what is exposed.** Outside-in checks examine FileMaker interfaces, public access and TLS configuration.
+* **Understand what is happening.** Inside-out monitoring brings FileMaker logs, failed-login activity, runtime changes and file integrity into view.
+* **Know what to do next.** FileMaker-specific guidance helps you address findings, verify changes and watch for configuration drift.
+
+FM Shield is in closed pre-release: you can request a demo and follow its progress. Commercial subscriptions are not open yet. Our free FileMaker Server Java and Node.js upgrade and rollback runbooks will be published here, in this community.
+
+➡️ **[Visit fmshield.tech](https://fmshield.tech/)**  ·  [Read the announcement](https://ai2fm.com/announcements.html#fm-shield-website-live)
+
+---
+
 ## 🐞 Bug Reports & Feature Requests
 
 While the core translation engine is proprietary, **this repository serves as our public community hub**. 
