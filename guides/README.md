@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "ai2fm Guides: scripts and FileMaker files"
+permalink: /guides/
 ---
 
 # ai2fm Guides: scripts and FileMaker files
