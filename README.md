@@ -98,7 +98,9 @@ v2.5 and later have no permanent free tier. v2.4 is no longer offered for new do
 
 * **21-Day Demo:** the complete extension at no cost for 21 days. No credit card required. Registration and machine activation are required. After expiry, the extension's active features are locked until a valid licence is entered.
   The paid Agent Pack is not included in the demo.
-* For a limited time, **Professional Seat — \$120 / yr:** the activated extension, the FileMaker round trip and the $`\color{#0969DA}\textbf{ai2fm Agent Pack, the ai2fm Corpus for AI Agents}`$.
+* **Professional Seat — \$180 / yr:** annual subscription for the activated extension and the FileMaker round trip: full bi-directional translation, unlimited code transformations and secure device locking.
+* **ai2fm Agent Pack — \$90 / yr** *(coming soon)*: annual subscription to the $`\color{#0969DA}\textbf{ai2fm Agent Pack, the ai2fm Corpus for AI Agents}`$: the .fmscript standard pages for AI agents and the FileMaker 26 script-step documentation.
+  Customers who purchased a paid extension licence by 30 November 2026 receive the Agent Pack free while that licence stays active.
 
 ➡️ **[Start the 21-day demo or buy a licence at ai2fm.com](https://ai2fm.com/)**
 
