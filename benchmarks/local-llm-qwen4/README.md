@@ -8,8 +8,6 @@ Why it matters: many FileMaker teams, especially in healthcare, finance, legal a
 
 The model builds we compared are kept anonymous (Model A to Model E). What this page shows is the evolution our R&D produced.
 
----
-
 ## The Setup
 
 All runs used the same Windows workstation and the same settings, so every number below compares like with like.
@@ -20,8 +18,6 @@ All runs used the same Windows workstation and the same settings, so every numbe
 | **CPU** | Intel Xeon E5-2696 v3 (18 cores) |
 | **RAM** | 128 GB DDR4 |
 | **Runs** | identical settings for every model; Effort = High unless stated |
-
----
 
 ## Phase 1: Five Builds of the Same Model, Before Any Training
 
@@ -64,8 +60,6 @@ Model E scored lowest out of the box, and we chose it anyway:
 A fast, focused model is the better base to teach. The next phase shows that bet paying off.
 
 **What every untrained build got wrong:** exact `.fmscript` parameter order (`P1`/`P2`), the FileMaker 2025 vs. 2026 `Execute SQL` credential rules (`P5`), and strict version boundaries (`P6`). That is the knowledge the Agent Pack holds.
-
----
 
 ## Phase 1b: Training on One Free Agent Pack Page
 
@@ -112,8 +106,6 @@ Across the 10 prompts, thinking tokens fell from 7,750 to **1,811**, and the ove
 
 **What the dips tell us:** on `P8` the model confused the `ExecuteSQL()` *calculation function* with the trained `Execute SQL` *script step*. Teaching one topic pulls the model toward it. That is why ai2fm localMagic trains on the full Agent Pack, across every step and every FileMaker version, and not on one page.
 
----
-
 ## Two Findings We Shared with the Community
 
 Our R&D found two new problems in the Qwen4 tooling. We shared them:
@@ -124,8 +116,6 @@ Our R&D found two new problems in the Qwen4 tooling. We shared them:
    LoRA tensor 'blk.0.attn_gate.weight' does not exist in base model
    ```
    We built an exact conversion that matches the merged layout, with no approximation error. Trained adapters now load and run at full speed.
-
----
 
 ## The Questions We Asked
 
@@ -353,8 +343,6 @@ Using ONLY the attached `.fmscript` specifications for `New Window`, `Create PDF
 ~~~~
 
 </details>
-
----
 
 ## What Comes Next: ai2fm localMagic
 
