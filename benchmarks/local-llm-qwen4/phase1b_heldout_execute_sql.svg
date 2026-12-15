@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Phase 1b: held-out Execute SQL tasks E1–E5, before and after training on one public step" font-family='system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif'>
+<title>Phase 1b: held-out Execute SQL tasks E1–E5, before and after training on one public step</title>
+<rect width="900" height="260" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Phase 1b: held-out Execute SQL tasks E1–E5, before and after training on one public step</text>
+<text x="20.0" y="52.0" font-size="13" fill="#666666" text-anchor="start" font-weight="normal">Model E, untrained vs. trained on one free Agent Pack page only: Execute SQL.</text>
+<rect x="20" y="68" width="12" height="12" rx="2" fill="#a8a8a8"/>
+<text x="38.0" y="79.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Untrained</text>
+<rect x="112" y="68" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="130.0" y="79.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Trained (1-step LoRA)</text>
+<text x="138.0" y="138.5" font-size="13" fill="#191919" text-anchor="end" font-weight="normal">Effort = High</text>
+<text x="138.0" y="198.5" font-size="13" fill="#191919" text-anchor="end" font-weight="normal">Effort = Off</text>
+<text x="150.0" y="102.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Score / 100 (higher is better)</text>
+<line x1="150.0" y1="112" x2="150.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="150.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<line x1="195.0" y1="112" x2="195.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="195.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">25</text>
+<line x1="240.0" y1="112" x2="240.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="240.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">50</text>
+<line x1="285.0" y1="112" x2="285.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="285.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">75</text>
+<line x1="330.0" y1="112" x2="330.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="330.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">100</text>
+<line x1="150" y1="112" x2="150" y2="220.0" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M150.0,116.0 H169.4 Q173.4,116.0 173.4,120.0 V130.0 Q173.4,134.0 169.4,134.0 H150.0 Z" fill="#a8a8a8"/>
+<text x="179.4" y="129.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">13.0</text>
+<path d="M150.0,136.0 H268.4 Q272.4,136.0 272.4,140.0 V150.0 Q272.4,154.0 268.4,154.0 H150.0 Z" fill="#257de0"/>
+<text x="278.4" y="149.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">68.0</text>
+<path d="M150.0,176.0 H187.4 Q191.4,176.0 191.4,180.0 V190.0 Q191.4,194.0 187.4,194.0 H150.0 Z" fill="#a8a8a8"/>
+<text x="197.4" y="189.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">23.0</text>
+<path d="M150.0,196.0 H239.6 Q243.6,196.0 243.6,200.0 V210.0 Q243.6,214.0 239.6,214.0 H150.0 Z" fill="#257de0"/>
+<text x="249.6" y="209.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">52.0</text>
+<text x="394.0" y="102.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Wall-clock, 5 tasks (lower is better)</text>
+<line x1="394.0" y1="112" x2="394.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="394.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">0s</text>
+<line x1="439.0" y1="112" x2="439.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="439.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">100s</text>
+<line x1="484.0" y1="112" x2="484.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="484.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">200s</text>
+<line x1="529.0" y1="112" x2="529.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="529.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">300s</text>
+<line x1="574.0" y1="112" x2="574.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="574.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">400s</text>
+<line x1="394" y1="112" x2="394" y2="220.0" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M394.0,116.0 H529.7 Q533.7,116.0 533.7,120.0 V130.0 Q533.7,134.0 529.7,134.0 H394.0 Z" fill="#a8a8a8"/>
+<text x="539.7" y="129.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">310.5 s</text>
+<path d="M394.0,136.0 H430.0 Q434.0,136.0 434.0,140.0 V150.0 Q434.0,154.0 430.0,154.0 H394.0 Z" fill="#257de0"/>
+<text x="440.0" y="149.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">88.8 s</text>
+<path d="M394.0,176.0 H436.5 Q440.5,176.0 440.5,180.0 V190.0 Q440.5,194.0 436.5,194.0 H394.0 Z" fill="#a8a8a8"/>
+<text x="446.5" y="189.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">103.4 s</text>
+<path d="M394.0,196.0 H422.1 Q426.1,196.0 426.1,200.0 V210.0 Q426.1,214.0 422.1,214.0 H394.0 Z" fill="#257de0"/>
+<text x="432.1" y="209.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">71.4 s</text>
+<text x="638.0" y="102.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Thinking tokens (lower is better)</text>
+<line x1="638.0" y1="112" x2="638.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="638.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<line x1="698.0" y1="112" x2="698.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="698.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">2K</text>
+<line x1="758.0" y1="112" x2="758.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="758.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">4K</text>
+<line x1="818.0" y1="112" x2="818.0" y2="220.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="818.0" y="235.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">6K</text>
+<line x1="638" y1="112" x2="638" y2="220.0" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M638.0,116.0 H774.2 Q778.2,116.0 778.2,120.0 V130.0 Q778.2,134.0 774.2,134.0 H638.0 Z" fill="#a8a8a8"/>
+<text x="784.2" y="129.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">4,672</text>
+<path d="M638.0,136.0 H651.1 Q655.1,136.0 655.1,140.0 V150.0 Q655.1,154.0 651.1,154.0 H638.0 Z" fill="#257de0"/>
+<text x="661.1" y="149.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">571</text>
+
+<text x="644.0" y="189.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">0</text>
+
+<text x="644.0" y="209.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">0</text>
+</svg>

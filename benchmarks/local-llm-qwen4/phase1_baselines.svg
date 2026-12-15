@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="286" viewBox="0 0 900 286" role="img" aria-label="Phase 1: five Qwen4-35B-A3B builds on ai2fm-bench v1" font-family='system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif'>
+<title>Phase 1: five Qwen4-35B-A3B builds on ai2fm-bench v1</title>
+<rect width="900" height="286" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Phase 1: five Qwen4-35B-A3B builds on ai2fm-bench v1</text>
+<text x="20.0" y="52.0" font-size="13" fill="#666666" text-anchor="start" font-weight="normal">Same workstation and settings, Effort = High. Models anonymised. Blue: Model E, the base we chose to train.</text>
+<text x="138.0" y="109.5" font-size="13" fill="#191919" text-anchor="end" font-weight="normal">Model A</text>
+<text x="138.0" y="139.5" font-size="13" fill="#191919" text-anchor="end" font-weight="normal">Model B</text>
+<text x="138.0" y="169.5" font-size="13" fill="#191919" text-anchor="end" font-weight="normal">Model C</text>
+<text x="138.0" y="199.5" font-size="13" fill="#191919" text-anchor="end" font-weight="normal">Model D</text>
+<text x="138.0" y="229.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">Model E</text>
+<text x="150.0" y="82.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Score / 100 (higher is better)</text>
+<line x1="150.0" y1="92" x2="150.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="150.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<line x1="195.0" y1="92" x2="195.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="195.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">25</text>
+<line x1="240.0" y1="92" x2="240.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="240.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">50</text>
+<line x1="285.0" y1="92" x2="285.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="285.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">75</text>
+<line x1="330.0" y1="92" x2="330.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="330.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">100</text>
+<line x1="150" y1="92" x2="150" y2="240.0" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M150.0,96.0 H268.4 Q272.4,96.0 272.4,100.0 V110.0 Q272.4,114.0 268.4,114.0 H150.0 Z" fill="#a8a8a8"/>
+<text x="278.4" y="109.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">68.0</text>
+<path d="M150.0,126.0 H261.2 Q265.2,126.0 265.2,130.0 V140.0 Q265.2,144.0 261.2,144.0 H150.0 Z" fill="#a8a8a8"/>
+<text x="271.2" y="139.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">64.0</text>
+<path d="M150.0,156.0 H257.6 Q261.6,156.0 261.6,160.0 V170.0 Q261.6,174.0 257.6,174.0 H150.0 Z" fill="#a8a8a8"/>
+<text x="267.6" y="169.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">62.0</text>
+<path d="M150.0,186.0 H252.2 Q256.2,186.0 256.2,190.0 V200.0 Q256.2,204.0 252.2,204.0 H150.0 Z" fill="#a8a8a8"/>
+<text x="262.2" y="199.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">59.0</text>
+<path d="M150.0,216.0 H250.4 Q254.4,216.0 254.4,220.0 V230.0 Q254.4,234.0 250.4,234.0 H150.0 Z" fill="#257de0"/>
+<text x="260.4" y="229.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">58.0</text>
+<text x="394.0" y="82.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Wall-clock, 10 prompts (lower is better)</text>
+<line x1="394.0" y1="92" x2="394.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="394.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">0m</text>
+<line x1="454.0" y1="92" x2="454.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="454.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">15m</text>
+<line x1="514.0" y1="92" x2="514.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="514.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">30m</text>
+<line x1="574.0" y1="92" x2="574.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="574.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">45m</text>
+<line x1="394" y1="92" x2="394" y2="240.0" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M394.0,96.0 H543.7 Q547.7,96.0 547.7,100.0 V110.0 Q547.7,114.0 543.7,114.0 H394.0 Z" fill="#a8a8a8"/>
+<text x="553.7" y="109.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">38m 25s</text>
+<path d="M394.0,126.0 H504.1 Q508.1,126.0 508.1,130.0 V140.0 Q508.1,144.0 504.1,144.0 H394.0 Z" fill="#a8a8a8"/>
+<text x="514.1" y="139.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">28m 32s</text>
+<path d="M394.0,156.0 H506.9 Q510.9,156.0 510.9,160.0 V170.0 Q510.9,174.0 506.9,174.0 H394.0 Z" fill="#a8a8a8"/>
+<text x="516.9" y="169.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">29m 14s</text>
+<path d="M394.0,186.0 H562.9 Q566.9,186.0 566.9,190.0 V200.0 Q566.9,204.0 562.9,204.0 H394.0 Z" fill="#a8a8a8"/>
+<text x="572.9" y="199.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">43m 13s</text>
+<path d="M394.0,216.0 H444.2 Q448.2,216.0 448.2,220.0 V230.0 Q448.2,234.0 444.2,234.0 H394.0 Z" fill="#257de0"/>
+<text x="454.2" y="229.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">13m 33s</text>
+<text x="638.0" y="82.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Thinking tokens (lower is better)</text>
+<line x1="638.0" y1="92" x2="638.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="638.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<line x1="698.0" y1="92" x2="698.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="698.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">20K</text>
+<line x1="758.0" y1="92" x2="758.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="758.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">40K</text>
+<line x1="818.0" y1="92" x2="818.0" y2="240.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="818.0" y="255.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">60K</text>
+<line x1="638" y1="92" x2="638" y2="240.0" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M638.0,96.0 H761.3 Q765.3,96.0 765.3,100.0 V110.0 Q765.3,114.0 761.3,114.0 H638.0 Z" fill="#a8a8a8"/>
+<text x="771.3" y="109.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">42,441</text>
+<path d="M638.0,126.0 H722.3 Q726.3,126.0 726.3,130.0 V140.0 Q726.3,144.0 722.3,144.0 H638.0 Z" fill="#a8a8a8"/>
+<text x="732.3" y="139.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">29,444</text>
+<path d="M638.0,156.0 H731.5 Q735.5,156.0 735.5,160.0 V170.0 Q735.5,174.0 731.5,174.0 H638.0 Z" fill="#a8a8a8"/>
+<text x="741.5" y="169.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">32,506</text>
+<path d="M638.0,186.0 H789.2 Q793.2,186.0 793.2,190.0 V200.0 Q793.2,204.0 789.2,204.0 H638.0 Z" fill="#a8a8a8"/>
+<text x="799.2" y="199.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">51,741</text>
+<path d="M638.0,216.0 H657.2 Q661.2,216.0 661.2,220.0 V230.0 Q661.2,234.0 657.2,234.0 H638.0 Z" fill="#257de0"/>
+<text x="667.2" y="229.5" font-size="12" fill="#191919" text-anchor="start" font-weight="normal">7,750</text>
+</svg>

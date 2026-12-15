@@ -51,6 +51,12 @@ Russell Watson's [fmIDE](https://github.com/fmIDE/fmIDE) main script, with its 8
 
 ➡️ **[See the fmIDE benchmark](benchmarks/fmIDE/README.md)**
 
+### 🤖 R&D: a local AI model for FileMaker, trained on one free page
+
+At ai2fm we do AI training R&D too. We trained a 35-billion-parameter open-weight model on an ordinary desktop with an **8 GB graphics card**, using only **one free page of the ai2fm Agent Pack**: Execute SQL. On Execute SQL tasks it had never seen, it went from **13 to 68 out of 100**, 3.5× faster; on our FileMaker 2026 Execute SQL prompt, from **15 to 100**. This is the base of **ai2fm localMagic**, our coming private, offline FileMaker model.
+
+➡️ **[Read the R&D results](benchmarks/local-llm-qwen4/README.md)**
+
 ### 🧾 A free sample of the ai2fm Agent Pack
 
 **Execute SQL** is one complete page from the $`\color{#0969DA}\textbf{ai2fm Agent Pack, the ai2fm Corpus for AI Agents}`$, free to read, so you can see the quality of what the full product includes: the step's `.fmscript` syntax and every parameter, fourteen tested examples (a complete create, read, update and delete set), and the FileMaker files they come from. Every example opens as a coloured page.

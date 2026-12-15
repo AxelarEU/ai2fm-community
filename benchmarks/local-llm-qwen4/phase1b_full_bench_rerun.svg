@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="464" viewBox="0 0 900 464" role="img" aria-label="Phase 1b: the full 10-prompt ai2fm-bench v1, before and after the one-step training" font-family='system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif'>
+<title>Phase 1b: the full 10-prompt ai2fm-bench v1, before and after the one-step training</title>
+<rect width="900" height="464" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Phase 1b: the full 10-prompt ai2fm-bench v1, before and after the one-step training</text>
+<text x="20.0" y="52.0" font-size="13" fill="#666666" text-anchor="start" font-weight="normal">Model E, Effort = High. Overall 58.0 → 60.0. P1, P6 and P8 cover steps and functions it was not trained on.</text>
+<circle cx="26" cy="74" r="5" fill="#a8a8a8"/>
+<text x="38.0" y="79.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Untrained</text>
+<circle cx="118" cy="74" r="5" fill="#257de0"/>
+<text x="130.0" y="79.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">Trained (1-step LoRA)</text>
+<line x1="330.0" y1="106" x2="330.0" y2="412.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="330.0" y="428.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">0</text>
+<line x1="440.0" y1="106" x2="440.0" y2="412.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="440.0" y="428.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">25</text>
+<line x1="550.0" y1="106" x2="550.0" y2="412.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="550.0" y="428.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">50</text>
+<line x1="660.0" y1="106" x2="660.0" y2="412.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="660.0" y="428.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">75</text>
+<line x1="770.0" y1="106" x2="770.0" y2="412.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="770.0" y="428.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal">100</text>
+<text x="550.0" y="446.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">Score / 100</text>
+<text x="20.0" y="446.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal">One dot only: the same score before and after.</text>
+<text x="830.0" y="100.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal">Change</text>
+<text x="20.0" y="131.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P1</text>
+<text x="56.0" y="131.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Multi-step workflow (Card, Sort, PDF)</text>
+<line x1="440.0" y1="127.0" x2="396.0" y2="127.0" stroke="#c2c2c2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="440.0" cy="127.0" r="5" fill="#a8a8a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="396.0" cy="127.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="830.0" y="131.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="normal">−10</text>
+<text x="20.0" y="161.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P2</text>
+<text x="56.0" y="161.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">FM 2026 ODBC Execute SQL, zero-shot</text>
+<line x1="396.0" y1="157.0" x2="770.0" y2="157.0" stroke="#c2c2c2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="396.0" cy="157.0" r="5" fill="#a8a8a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="770.0" cy="157.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="830.0" y="161.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">+85</text>
+<text x="20.0" y="191.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P3</text>
+<text x="56.0" y="191.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Execute SQL grammar, spec supplied</text>
+<circle cx="682.0" cy="187.0" r="5" fill="#a8a8a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="682.0" cy="187.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="830.0" y="191.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="normal">0</text>
+<text x="20.0" y="221.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P4</text>
+<text x="56.0" y="221.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">New Window + Save Records as PDF</text>
+<circle cx="572.0" cy="217.0" r="5" fill="#a8a8a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="572.0" cy="217.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="830.0" y="221.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="normal">0</text>
+<text x="20.0" y="251.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P5</text>
+<text x="56.0" y="251.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Debug Execute SQL, FM 2025 vs. 2026</text>
+<line x1="484.0" y1="247.0" x2="506.0" y2="247.0" stroke="#c2c2c2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="484.0" cy="247.0" r="5" fill="#a8a8a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="506.0" cy="247.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="830.0" y="251.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="normal">+5</text>
+<text x="20.0" y="281.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P6</text>
+<text x="56.0" y="281.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">FileMaker 17 version-boundary trap</text>
+<line x1="528.0" y1="277.0" x2="418.0" y2="277.0" stroke="#c2c2c2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="528.0" cy="277.0" r="5" fill="#a8a8a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="418.0" cy="277.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="830.0" y="281.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">−25</text>
+<text x="20.0" y="311.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P7</text>
+<text x="56.0" y="311.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Author a .fmfn custom function</text>
+<circle cx="704.0" cy="307.0" r="5" fill="#a8a8a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="704.0" cy="307.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="830.0" y="311.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="normal">0</text>
+<text x="20.0" y="341.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P8</text>
+<text x="56.0" y="341.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Repair ExecuteSQL() escaping</text>
+<line x1="682.0" y1="337.0" x2="440.0" y2="337.0" stroke="#c2c2c2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="682.0" cy="337.0" r="5" fill="#a8a8a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="440.0" cy="337.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="830.0" y="341.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">−55</text>
+<text x="20.0" y="371.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P9</text>
+<text x="56.0" y="371.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Long-context Q&amp;A, ~16.7k tokens</text>
+<circle cx="682.0" cy="367.0" r="5" fill="#a8a8a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="682.0" cy="367.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="830.0" y="371.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="normal">0</text>
+<text x="20.0" y="401.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P10</text>
+<text x="56.0" y="401.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Long-context synthesis, ~26k tokens</text>
+<line x1="682.0" y1="397.0" x2="770.0" y2="397.0" stroke="#c2c2c2" stroke-width="2" stroke-linecap="round"/>
+<circle cx="682.0" cy="397.0" r="5" fill="#a8a8a8" stroke="#ffffff" stroke-width="2"/>
+<circle cx="770.0" cy="397.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="830.0" y="401.5" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">+20</text>
+</svg>
