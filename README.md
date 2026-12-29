@@ -57,6 +57,12 @@ At ai2fm we do AI training R&D too. We trained a 35-billion-parameter open-weigh
 
 ➡️ **[Read the R&D results](benchmarks/local-llm-qwen4/README.md)**
 
+### 🩹 R&D: Fine-Tuning of Fine-Tuning
+
+A fine-tuned local FileMaker model kept two stubborn mistakes: saving a merged PDF to a file instead of a container field, and committing without `Open Transaction []`. We fixed each in **4 seconds, with no retraining**, touching less than 0.006% of the model, and the scripts and prose it already got right came out identical.
+
+➡️ **[Read Fine-Tuning of Fine-Tuning](benchmarks/fine-tuning-of-fine-tuning/README.md)**
+
 ### 🧾 A free sample of the ai2fm Agent Pack
 
 **Execute SQL** is one complete page from the $`\color{#0969DA}\textbf{ai2fm Agent Pack, the ai2fm Corpus for AI Agents}`$, free to read, so you can see the quality of what the full product includes: the step's `.fmscript` syntax and every parameter, fourteen tested examples (a complete create, read, update and delete set), and the FileMaker files they come from. Every example opens as a coloured page.
